@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CTRL* Premium Tee — Product Detail</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<div class="logo">CTRL* <span class="symbol">©</span></div>
+<nav>
+    <ul>
+        <li><a href="index.html#home">HOME</a></li>
+        <li><a href="index.html#collection">COLLECTION</a></li>
+        <li><a href="index.html#shop">SHOP</a></li>
+        <li><a href="index.html#contact">CONTACT</a></li>
+        <li><a href="cart.html">CART</a></li> <!-- nový odkaz -->
+    </ul>
+</nav>
+</header>
+
+<section class="product-detail">
+<div class="product-detail-container">
+    <img src="fotky/07.png" alt="CTRL Premium Tee">
+    <div class="product-info">
+        <h2>CTRL* Premium Tee</h2>
+        <p class="price">€25.00</p>
+        <p class="desc">
+            Premium eddition T-shirt with the inscription: Seen This Angel?
+        </p>
+
+        <label for="size">Size:</label>
+        <select id="size" name="size">
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+            <option>XL</option>
+            <option>XXL</option>
+        </select>
+
+        <button class="add-to-cart"
+            data-name="CTRL* Premium Tee" 
+            data-price="25.00" 
+            data-image="fotky/07.png">
+            Add to Cart
+        </button>
+    </div>
+</div>
+</section>
+
+<script src="script.js"></script>
+<script>
+document.querySelector('.add-to-cart').addEventListener('click', function() {
+    const size = document.getElementById('size').value;
+    addToCart('CTRL* Premium Tee', 25, 'fotky/07.png', size);
+});
+</script>
+
+<footer>
+<p>© 2025 CTRL* — All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
